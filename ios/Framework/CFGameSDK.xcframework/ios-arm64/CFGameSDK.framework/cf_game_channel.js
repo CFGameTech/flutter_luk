@@ -33,7 +33,7 @@ var cf_game={
     },
     OpenApi:{
         getBaseInfo: function (callback,dataJson) {
-                console.log("sdk getBaseInfo 1846");
+                console.log("sdk getBaseInfo 2021");
                 console.log(window.webkit.messageHandlers);
                 var invokeId = getInvokeId();
                 cfgCallJsBacks[invokeId] = callback;
@@ -181,7 +181,7 @@ var cf_game={
             CFGameLife.onGamePurchaseResult.postMessage(message);
         },
         onGameMusicStartPlay(musicId,musicUrl,isLoop){
-            console.log("sdk onGameMusicStartPlay");
+//            console.log("sdk onGameMusicStartPlay");
             var message = {
                 data:{
                     musicId:musicId,
@@ -193,12 +193,12 @@ var cf_game={
             CFGameLife.onGameMusicStartPlay.postMessage(message);
         },
         onGameMusicStopPlay(musicId){
-            console.log("sdk onGameMusicStopPlay");
+//            console.log("sdk onGameMusicStopPlay");
             CFGameLife.onGameMusicStopPlay.postMessage(musicId);
             
         },
         onGameEffectSoundStartPlay(soundId,soundUrl,isLoop){
-            console.log("sdk onGameEffectSoundStartPlay");
+//            console.log("sdk onGameEffectSoundStartPlay");
             var message = {
                 data:{
                     soundId:soundId,
@@ -210,7 +210,7 @@ var cf_game={
             CFGameLife.onGameEffectSoundStartPlay.postMessage(message);
         },
         onGameEffectSoundStopPlay(soundId){
-            console.log("sdk onGameEffectSoundStopPlay");
+//            console.log("sdk onGameEffectSoundStopPlay");
             CFGameLife.onGameEffectSoundStopPlay.postMessage(soundId);
         },
         appCallGame(dataStr){

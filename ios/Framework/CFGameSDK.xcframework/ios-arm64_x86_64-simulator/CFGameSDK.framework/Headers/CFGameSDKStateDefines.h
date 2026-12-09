@@ -33,6 +33,12 @@ static NSString *cf_app_call_get_player_state = @"cf_app_call_get_player_state";
 static NSString *cf_app_call_change_money_icon = @"cf_app_call_change_money_icon";
 //  发送透传字段
 static NSString *cf_app_call_game_ext = @"cf_app_call_game_ext";
+//  设置游戏帧率
+static NSString *cf_app_call_game_set_fps = @"cf_app_call_game_set_fps";
+//  进入旁观视角
+static NSString *cf_app_call_game_watches = @"cf_app_call_game_watches";
+//  更新游戏窗口
+static NSString *cf_app_call_update_game_window = @"cf_app_call_update_game_window";
 
 
 #pragma mark - 游戏状态上报
@@ -76,6 +82,8 @@ static NSString *cf_game_call_game_popup_close = @"cf_game_call_game_popup_close
 static NSString *cf_game_call_game_load_game_info = @"cf_game_call_game_load_game_info";
 //  token过期通知
 static NSString *cf_game_call_token_expire = @"cf_game_call_token_expire";
+
+
 
 #pragma mark - 玩家状态上报
 //  加入状态

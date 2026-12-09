@@ -14,7 +14,7 @@
 		</data>
 		<key>Headers/CFGameSDKStateDefines.h</key>
 		<data>
-		4Fc/hJ27qn8elFBNFH2KHDEzE4Y=
+		ik0w/YR1Kul+JpsTxczx/pQsTN8=
 		</data>
 		<key>Info.plist</key>
 		<data>
@@ -30,7 +30,7 @@
 		</data>
 		<key>cf_game_channel.js</key>
 		<data>
-		RQPT5sCOQi8DryORUoz1k2HJDsk=
+		CD+4FiSePOJB2yijLSIlRDv4bvs=
 		</data>
 		<key>cfsdk_default_ic.png</key>
 		<data>
@@ -47,6 +47,14 @@
 		<key>cfsdk_list_btn_guanbi@2x.png</key>
 		<data>
 		cLu0ZG1ey7iw6OQMm7o6qWifbNo=
+		</data>
+		<key>cfsdk_list_duo_bg@2x.png</key>
+		<data>
+		oUuCJ8EkVO4DliYfG/in46V+xWQ=
+		</data>
+		<key>cfsdk_list_title_bg@2x.png</key>
+		<data>
+		wRVVgyiPmjybOH2OxSzsfdq2i9c=
 		</data>
 		<key>cfsdk_list_title_en@2x.png</key>
 		<data>
@@ -85,7 +93,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			pGLMdnSfa3+0nxeIhRRxR432Cq5CBLKxWsJHhq5SGsM=
+			Klad3EuE6jXRsL7/Yi40cnDkoxa9xYjOBl2S+TxvB2M=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -106,7 +114,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Gx2VpteaiL3gg72q/tJTB7Dczseu7H4CCO+otziY6Wc=
+			yar/3kUkFJ4AU/O7tDdhxd7JqngWUNj9QcqTBld/xys=
 			</data>
 		</dict>
 		<key>cfsdk_default_ic.png</key>
@@ -135,6 +143,20 @@
 			<key>hash2</key>
 			<data>
 			EMnWQvOXFHXLmAV59MYxtv+laAiW89/7XuQ9R56EbJ8=
+			</data>
+		</dict>
+		<key>cfsdk_list_duo_bg@2x.png</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			3iLrby6mVCfF3YTRi4Xmn3F6QgyVJdRKtXyGh3iQ4qA=
+			</data>
+		</dict>
+		<key>cfsdk_list_title_bg@2x.png</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			XOBp925VGKKSGmAiTwj03bPU4bLGA/lL8lgomkimu3M=
 			</data>
 		</dict>
 		<key>cfsdk_list_title_en@2x.png</key>
